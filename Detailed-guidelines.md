@@ -3,10 +3,7 @@
 ## Modeling with GenieLamp
 
 * [[Project structure|Project-structure]]
-* [[Logical model|Logical-model]]
-    * [[Data types|Data-types]]
-    * [[Entities|Entities]]
-    * [[Relations|Relations]]
+* [[Logical model|Logical-model]] - structure and elements (data types, entities etc)
 * [[Spell hints|Spell-hints]] - physical model details
 * [[Genies|Genies]] - how to use and configure
 * [[Patterns|Patterns]]
