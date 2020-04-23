@@ -1,5 +1,3 @@
-# Quick start 3. Generating and building code
-
 ## Configuring build of modeling project
 
 We need to change some project properties to generate code from Visual Studio. Select "All configuration" and clear all settings on the "NMake" page. Then add spell tool calling as "Build command line". For example:
