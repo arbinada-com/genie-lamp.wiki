@@ -1,5 +1,12 @@
 GenieLamp provide an extended logical level model based on entity-relation concept with drill-down options for specifying physical details of target platforms.
 
+## Model elements
+
+* [[Data types|Data-types]]
+* [[Enumerations]]
+* [[Entities]]
+* [[Relations]]
+
 ## Model structure
 
 Here is a typical structure of your model.
@@ -42,10 +49,3 @@ Here is a typical structure of your model.
 			<AttributeMatch attribute="Id" attribute2="ParentId" />
 		</Relation>
 	</Model>
-
-## Model elements
-
-* [[Data types|Data-types]]
-* [[Enumerations]]
-* [[Entities]]
-* [[Relations]]
