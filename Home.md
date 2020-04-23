@@ -8,4 +8,4 @@ The key point is your model that produces ready-to-compile code including many b
 * [[Detailed guidelines]]
 * [[Supported platforms]]
 
-
+[[/images/GenieLamp_HowItWorks_Short.png]]
